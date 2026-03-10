@@ -1,2 +1,1 @@
-cd "C:\Users\Mateus Juan\Desktop\api_java"
 mvn spring-boot:run
